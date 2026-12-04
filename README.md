@@ -2,7 +2,30 @@
   <img src="assets/icon_256.png" alt="THPS 2X Recompiled for Android" width="160">
 </p>
 
-# THPS 2X Recompiled - Android
+<h1 align="center">THPS 2X Recompiled - Android</h1>
+
+<p align="center">
+  <b>Tony Hawk's Pro Skater 2X (Xbox, USA) as a native Android app - built on your device from your own disc.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/almost-drowned-rat/THPS2X-Recompiled-Android/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/almost-drowned-rat/THPS2X-Recompiled-Android?label=release"></a>
+  <a href="https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/latest"><img alt="Windows / Linux" src="https://img.shields.io/github/v/release/almost-drowned-rat/THPS2X-Recompiled?label=windows%20%2F%20linux"></a>
+  <img alt="Android arm64" src="https://img.shields.io/badge/platforms-Android%20arm64-informational">
+  <img alt="Vulkan" src="https://img.shields.io/badge/renderer-Vulkan-red">
+  <a href="LICENSE"><img alt="GPL-3.0-or-later" src="https://img.shields.io/badge/licence-GPL--3.0--or--later-green"></a>
+</p>
+
+<p align="center">
+  <a href="#highlights">Highlights</a> ·
+  <a href="#play-in-three-steps">Play in three steps</a> ·
+  <a href="#status">Download</a> ·
+  <a href="#features-in-detail">Features</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#controls">Controls</a> ·
+  <a href="#troubleshooting">Troubleshooting</a> ·
+  <a href="https://github.com/almost-drowned-rat/THPS2X-Recompiled">Windows / Linux</a>
+</p>
 
 The Android version of [THPS 2X Recompiled](https://github.com/almost-drowned-rat/THPS2X-Recompiled), the static
 recompilation of *Tony Hawk's Pro Skater 2X* (Xbox, USA). One app: you pick your own disc image, the game is
@@ -25,6 +48,28 @@ touch controls.
 
 > **Only tested on Snapdragon.** I can only test on a **Snapdragon 8 Gen 2** (Adreno 740), so I cannot test any other
 > chip (Exynos, Tensor, MediaTek / Mali, older Snapdragons).
+
+## Highlights
+
+| | | |
+|---|---|---|
+| ⚙️ | **Native on your device** | - no emulator: the Xbox program translated to C<br>- compiled for arm64 on the device<br>- the picture drawn with Vulkan<br>- the app carries no game code |
+| 💿 | **Built from your own disc** | - your own disc image, picked in the app<br>- built once, a few minutes<br>- every later start goes straight into the game<br>- after an app update rebuilt once more, without asking for the disc again<br>- your own file stays where it is |
+| 🛹 | **Everything of the PC port v2.0.2** | - the classic career<br>- THPS 1 score calculation<br>- the original THPS 2 physics<br>- button cheats<br>- custom soundtracks<br>- RECOMP OPTIONS: DISPLAY, POST PROCESSING, PERFORMANCE, RENDERING, BUTTON CHEATS, BOOT ANIMATION |
+| 🎞️ | **60 or 120 fps** | - FRAME RATE 120 in RECOMP OPTIONS<br>- on a display with 120 Hz<br>- the game never speeds up<br>- menus and levels at 60 fps, 120 fps with FRAME RATE 120 on the AYN Odin 2 Portal |
+| 📻 | **Your own soundtracks** | - BACK > Settings > Soundtracks > Import folder...<br>- MP3, FLAC, Ogg Vorbis and WAV<br>- a folder is one album; a folder of album folders gives one album each<br>- SD cards work too<br>- up to 128 songs per album, `.m3u` sets the order<br>- your files stay where they are |
+| 🧰 | **One setup screen** | - your disc image and the graphics driver<br>- a progress bar with the step and its time<br>- the screen stays on while it builds<br>- **Quit** asks first and stops cleanly |
+| 🔧 | **Graphics driver of your choice** | - the system driver or a Turnip package (`.adpkg.zip`) from a file<br>- up to 5 packages kept<br>- switched in the BACK menu<br>- tested with purple-turnip T30<br>- no driver comes with the app |
+| 🎮 | **Gamepads, handhelds, touch** | - gamepads out of the box; on *Automatic* the touch buttons hide<br>- a handheld's own controls<br>- a floating stick, A B X Y, WHITE / BLACK, LT / RT and START<br>- move, resize and hide the touch buttons, set their opacity |
+| 📋 | **BACK menu** | - slides in from the left<br>- controls and touch layout<br>- saves export / import as one zip<br>- log export for bug reports<br>- boot animation, graphics driver, licences |
+| 💾 | **Updates keep your saves** | - signed with the project's own key<br>- every update installs over the previous version<br>- automatic updates with [Obtainium](https://github.com/ImranR98/Obtainium)<br>- saves in the app's folder in shared storage |
+
+## Play in three steps
+
+1. **Download** the APK from [Releases](https://github.com/almost-drowned-rat/THPS2X-Recompiled-Android/releases/latest) and install it (Android 10+, arm64).
+2. **Start it and pick your disc image** - your own *Tony Hawk's Pro Skater 2X* (USA) - and, on Snapdragon, a
+   **Turnip** driver package (recommended; see above).
+3. **Tap Install and wait once** (a few minutes) while the game is built on your device - then play.
 
 ---
 
@@ -50,24 +95,49 @@ Tested on:
 |---|---|---|---|
 | AYN Odin 2 Portal | Snapdragon 8 Gen 2 / Adreno 740 | purple-turnip T30 | menus and levels at 60 fps, 120 fps with FRAME RATE 120, built-in controls work |
 
-## Features
+## Features in detail
+
+Click a topic to open it.
+
+<details>
+<summary><b>The game, native and built from your own disc</b></summary>
 
 - **The whole game, native on your device** - no emulator: the Xbox program is translated to C and compiled for
   arm64 on the device; the picture is drawn with **Vulkan**.
 - **Built from your own disc** - the app carries no game code; the first start builds the game once (a few minutes),
   then every start goes straight into the game.
+
+</details>
+
+<details>
+<summary><b>Setup screen and graphics driver</b></summary>
+
 - **One setup screen** (the standard of all my Android ports): your disc image and the graphics driver, a progress
   bar with the step and its time, **Quit** asks first and stops cleanly.
 - **Graphics driver of your choice** - the system driver or a **Turnip** package (`.adpkg.zip`) from a file; up to 5
   packages are kept and can be switched in the BACK menu. No driver comes with the app.
+
+</details>
+
+<details>
+<summary><b>Everything of the PC port, 60 or 120 fps</b></summary>
+
 - **Everything of the [PC port v2.0.2](https://github.com/almost-drowned-rat/THPS2X-Recompiled#readme)** - the classic
   career, THPS 1 score calculation, the original THPS 2 physics, button cheats, custom soundtracks, RECOMP OPTIONS
   (DISPLAY, POST PROCESSING, PERFORMANCE, RENDERING, BUTTON CHEATS, BOOT ANIMATION; on Android the game always runs
   full screen).
 - **60 or 120 fps** - FRAME RATE 120 in RECOMP OPTIONS runs on the device too (the game never speeds up), on a
   display with 120 Hz.
+
+</details>
+
+<details>
+<summary><b>Controls and the BACK menu</b></summary>
+
 - **Touch controls**, gamepads and a handheld's own controls.
 - **BACK menu** - controls, saves export / import, log export, boot animation, graphics driver, licences.
+
+</details>
 
 ## Requirements
 
@@ -78,6 +148,20 @@ Tested on:
 - Free storage: about **3 GB** during the first start (the image is copied in and extracted), about **1.5 GB** after it
 
 ## How it works
+
+```mermaid
+flowchart LR
+    A["Your disc image<br/>(USA)"] --> B["Copy in<br/>and extract"]
+    B --> C["Translate<br/>Xbox code to C"]
+    C --> D["Compile<br/>for arm64"]
+    D --> E["Native THPS 2X<br/>Vulkan"]
+```
+
+The app never contains any of the game's code: at the first start it copies your disc image in and extracts it (the
+copy is deleted afterwards), then translates the game's code to C and compiles it on the device - once, and once
+more after an app update. The picture is drawn with Vulkan, through the system driver or a Turnip driver you choose.
+
+### Step by step
 
 1. Install the app and start it. The setup screen opens.
 2. **Browse...** your disc image.

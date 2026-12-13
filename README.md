@@ -21,7 +21,6 @@
   <a href="#play-in-three-steps">Play in three steps</a> ·
   <a href="#status">Download</a> ·
   <a href="#features-in-detail">Features</a> ·
-  <a href="#how-it-works">How it works</a> ·
   <a href="#controls">Controls</a> ·
   <a href="#troubleshooting">Troubleshooting</a> ·
   <a href="https://github.com/almost-drowned-rat/THPS2X-Recompiled">Windows / Linux</a>
@@ -146,61 +145,6 @@ Click a topic to open it.
   recommended, link above). No driver is shipped with the app.
 - Your own **Tony Hawk's Pro Skater 2X (USA)** disc image (`.iso`)
 - Free storage: about **3 GB** during the first start (the image is copied in and extracted), about **1.5 GB** after it
-
-## How it works
-
-```mermaid
-flowchart LR
-    A["Your disc image<br/>(USA)"] --> B["Copy in<br/>and extract"]
-    B --> C["Translate<br/>Xbox code to C"]
-    C --> D["Compile<br/>for arm64"]
-    D --> E["Native THPS 2X<br/>Vulkan"]
-```
-
-The app never contains any of the game's code: at the first start it copies your disc image in and extracts it (the
-copy is deleted afterwards), then translates the game's code to C and compiles it on the device - once, and once
-more after an app update. The picture is drawn with Vulkan, through the system driver or a Turnip driver you choose.
-
-### Step by step
-
-1. Install the app and start it. The setup screen opens.
-2. **Browse...** your disc image.
-3. **Graphics driver (change...)**: keep the *system driver*, or choose *Turnip driver from a file* and pick the
-   Turnip package (`turnip_mrpurple_T30-toasted.adpkg.zip`, e.g. from your Download folder). You can change it any
-   time later in **BACK > Settings > Graphics driver**.
-4. **Install.** The image is copied into the app and extracted (the copy is deleted afterwards; your own file stays
-   where it is), then the game's code is translated and compiled on the device - **once**, a few minutes (and once
-   more after an app update, without asking for the disc again). Keep the app open; the screen stays on. **Quit**
-   asks first, then stops cleanly.
-5. **Play.** Every later start goes straight into the game.
-
-**Frame rate at first:** in the first minutes the frame rate can drop now and then: every new effect, scene or menu
-needs its shaders built once on the device, and they are kept for the next time.
-
-**Your files - saves and media:** they live in the app's folder in shared storage, reachable with adb or a file
-manager (one that shows `Android/data`):
-
-```
-/storage/emulated/0/Android/data/io.github.almostdrownedrat.thps2x/files/
-  saves/   your career, skaters, parks + settings.ini
-  media/   boot.mpg (your own boot animation) and your own soundtracks (one folder per album)
-```
-
-Back up your saves with `adb pull /sdcard/Android/data/io.github.almostdrownedrat.thps2x/files/saves`.
-**Uninstalling the app deletes this folder too** - back up first. The game itself (translated and compiled from your
-disc) stays in the app's internal storage.
-
-**Custom soundtracks:** **BACK > Settings > Soundtracks > Import folder...** and pick a folder with your music (it
-opens in the device's Music folder; SD cards work too). A folder with MP3 / FLAC / Ogg Vorbis / WAV files is one album;
-a folder of album folders gives one album each - so one pick can bring a whole collection. The app copies the music
-into its own `media/` folder (your files stay where they are), shows the albums, songs and size first, and restarts
-the game so it lists them; tap an album on that page to remove it. Then choose them in OPTIONS > GENERAL OPTIONS >
-SOUNDTRACKS. The game plays up to 128 songs per album; an .m3u list in a folder sets the track order. (Copying folders
-into `media/` with adb or a file manager works as well.)
-
-**Boot animation (optional):** your own `boot.mpg` (MPEG-1 video + MP2 audio, like the PC port) plays before the
-game. Either **BACK > Settings > Boot animation > Import file...**, or copy it into `media/` with adb. Turn it on /
-off in the game: OPTIONS > RECOMP OPTIONS > BOOT ANIMATION.
 
 ## Controls
 

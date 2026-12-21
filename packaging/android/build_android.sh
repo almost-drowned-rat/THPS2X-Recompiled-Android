@@ -174,8 +174,8 @@ cat > "$licA/README.txt" <<'LICEOF'
 THPS 2X Recompiled - Android: the licences of everything inside this app
 
 THPS 2X Recompiled (this app's own code)  GPL-3.0-or-later   github.com/almost-drowned-rat/THPS2X-Recompiled-Android
-xboxrecomp toolkit (option-c)           MIT, parts from xemu under LGPL-2.1-or-later (NOTICE lists them)
-                                        github.com/almost-drowned-rat/xboxrecomp-option-c
+Option-C toolkit                        MIT, parts from xemu under LGPL-2.1-or-later (NOTICE lists them)
+                                        github.com/almost-drowned-rat/Option-C
   in it: SMAA (MIT), miniz (MIT), pl_mpeg (MIT, the boot animation)
 SDL3                                    zlib               github.com/libsdl-org/SDL
 CPython 3.15 (embedded, for the lift)   PSF License        python.org

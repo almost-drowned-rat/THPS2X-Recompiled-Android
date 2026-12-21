@@ -10,10 +10,10 @@
   "project": "THPS 2X Recompiled - Android",
   "status": "released",
   "targets": ["Android"],
-  "toolchain": "xboxrecomp-option-c",
+  "toolchain": "Option-C",
   "approach": "Static recompilation of the player's own disc on the device at the first start, Vulkan renderer",
   "links": [
     { "label": "THPS 2X Recompiled (Windows / Linux)", "url": "https://github.com/almost-drowned-rat/THPS2X-Recompiled" },
-    { "label": "xboxrecomp toolkit (option-c)", "url": "https://github.com/almost-drowned-rat/xboxrecomp-option-c" }
+    { "label": "Option-C toolkit", "url": "https://github.com/almost-drowned-rat/Option-C" }
   ]
 }
